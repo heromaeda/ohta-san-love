@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Podcast Reactions on X — Ohta-san</title>
+<style>
+  :root {
+    --bg: #f7f9fa;
+    --fg: #0f1419;
+    --muted: #536471;
+    --accent: #1d9bf0;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+    line-height: 1.6;
+  }
+  header {
+    background: linear-gradient(135deg, #1d9bf0 0%, #0f6fb8 100%);
+    color: white;
+    padding: 60px 20px 50px;
+    text-align: center;
+  }
+  header h1 {
+    margin: 0 0 12px;
+    font-size: clamp(28px, 5vw, 44px);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  header p {
+    margin: 0;
+    font-size: clamp(15px, 2vw, 18px);
+    opacity: 0.95;
+    max-width: 640px;
+    margin: 0 auto;
+  }
+  main {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 40px 20px 80px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 24px;
+    align-items: start;
+  }
+  .tweet-card {
+    background: var(--card);
+    border-radius: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 4px 16px rgba(0,0,0,0.04);
+    overflow: hidden;
+    padding: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .tweet-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08), 0 8px 24px rgba(0,0,0,0.06);
+  }
+  .tweet-card blockquote {
+    margin: 0 !important;
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 14px;
+    padding: 20px;
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Reactions to the Podcast on X</h1>
+  <p>ポッドキャスト出演への素晴らしい反響をまとめました 🎙️</p>
+</header>
+
+<main>
+  <div class="grid">
+    <div class="tweet-card"><blockquote class="twitter-tweet"><a href="https://twitter.com/awakia/status/2047870670739275952"></a></blockquote></div>
+    <div class="tweet-card"><blockquote class="twitter-tweet"><a href="https://twitter.com/onishiki_plus/status/2047506366261313576"></a></blockquote></div>
+    <div class="tweet-card"><blockquote class="twitter-tweet"><a href="https://twitter.com/UG1N/status/2047786138488934689"></a></blockquote></div>
+    <div class="tweet-card"><blockquote class="twitter-tweet"><a href="https://twitter.com/kozo_fk/status/2047467703183814925"></a></blockquote></div>
+    <div class="tweet-card"><blockquote class="twitter-tweet"><a href="https://twitter.com/kenfjt/status/2048100665927651838"></a></blockquote></div>
+    <div class="tweet-card"><blockquote class="twitter-tweet"><a href="https://twitter.com/YUKI_KUNO_/status/2047961400958759257"></a></blockquote></div>
+    <div class="tweet-card"><blockquote class="twitter-tweet"><a href="https://twitter.com/kakizaking/status/2047501403011289318"></a></blockquote></div>
+    <div class="tweet-card"><blockquote class="twitter-tweet"><a href="https://twitter.com/TakefumiY/status/2047535393290293430"></a></blockquote></div>
+    <div class="tweet-card"><blockquote class="twitter-tweet"><a href="https://twitter.com/koki_okino/status/2047972880047321208"></a></blockquote></div>
+    <div class="tweet-card"><blockquote class="twitter-tweet"><a href="https://twitter.com/kataring/status/2047477195699093821"></a></blockquote></div>
+    <div class="tweet-card"><blockquote class="twitter-tweet"><a href="https://twitter.com/JohnnyDEPPU/status/2047682809175871785"></a></blockquote></div>
+    <div class="tweet-card"><blockquote class="twitter-tweet"><a href="https://twitter.com/JumpeiYoshida/status/2047108323489763405"></a></blockquote></div>
+    <div class="tweet-card"><blockquote class="twitter-tweet"><a href="https://twitter.com/79yuuki/status/2046817044860141757"></a></blockquote></div>
+    <div class="tweet-card"><blockquote class="twitter-tweet"><a href="https://twitter.com/takuya_tominaga/status/2046808466829054147"></a></blockquote></div>
+    <div class="tweet-card"><blockquote class="twitter-tweet"><a href="https://twitter.com/snaga/status/2047904184847184313"></a></blockquote></div>
+    <div class="tweet-card"><blockquote class="twitter-tweet"><a href="https://twitter.com/OkrmyKxsdu30011/status/2047456639981322509"></a></blockquote></div>
+  </div>
+</main>
+
+<footer>Made with ❤️ — embeds load directly from x.com</footer>
+
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
